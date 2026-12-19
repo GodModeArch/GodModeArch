@@ -57,7 +57,7 @@ These come from sites we own and run, so read them as proof of method. Client wo
 ## Work with us
 
 **[Godmode Digital](https://godmode.ph)**: offshore SEO and AI search for agencies, web studios and companies in the UK, US and Australia.
-- White label SEO and AI search, delivered under your brand
+- [White label SEO and AI search](https://godmode.ph/white-label-seo), delivered under your brand
 - SEO for website launches and migrations
 - Large page builds from structured data, the way REN.PH was built
 
